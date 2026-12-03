@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Amizex Accounting Solutions</title>
+  <meta name="description" content="Learn about Amizex Accounting Solutions—who we are, our mission, vision, structured approach, and commitment to clear business financial management.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Amizex Accounting Solutions Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M4 20L12 4L20 20" />
+            <path d="M7.5 14.5H16.5" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">AMIZEX</span>
+          <span class="brand-sub">Accounting Solutions</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="index.html" class="nav-link" data-nav="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a href="about.html" class="nav-link" data-nav="about.html">About Us</a>
+          </li>
+          <li class="nav-item" data-dropdown>
+            <button type="button" class="nav-link nav-dropdown-toggle" data-dropdown-toggle data-nav="services.html" aria-expanded="false" aria-haspopup="true">
+              Services
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="dropdown-menu" role="menu">
+              <a href="services.html" class="dropdown-link" role="menuitem">
+                <span class="dropdown-link-title">All Accounting Services</span>
+                <span class="dropdown-link-desc">Complete 7-pillar service overview</span>
+              </a>
+              <div class="dropdown-divider"></div>
+              <a href="services.html#bookkeeping" class="dropdown-link" role="menuitem">
+                <span class="dropdown-link-title">01. Bookkeeping Services</span>
+                <span class="dropdown-link-desc">Daily records, AP/AR &amp; reconciliations</span>
+              </a>
+              <a href="services.html#reporting" class="dropdown-link" role="menuitem">
+                <span class="dropdown-link-title">02. Accounting &amp; Financial Reporting</span>
+                <span class="dropdown-link-desc">P&amp;L, balance sheets &amp; cash flow</span>
+              </a>
+              <a href="services.html#payroll" class="dropdown-link" role="menuitem">
+                <span class="dropdown-link-title">03. Payroll Management</span>
+                <span class="dropdown-link-desc">Salary processing, payslips &amp; reporting</span>
+              </a>
+              <a href="services.html#tax-compliance" class="dropdown-link" role="menuitem">
+                <span class="dropdown-link-title">04. Tax &amp; Compliance Support</span>
+                <span class="dropdown-link-desc">Documentation &amp; return preparation support</span>
+              </a>
+              <a href="services.html#software" class="dropdown-link" role="menuitem">
+                <span class="dropdown-link-title">05. Accounting Software Management</span>
+                <span class="dropdown-link-desc">QuickBooks Online, Xero &amp; Zoho Books</span>
+              </a>
+              <a href="services.html#budgeting" class="dropdown-link" role="menuitem">
+                <span class="dropdown-link-title">06. Budgeting Services</span>
+                <span class="dropdown-link-desc">Operating budgets &amp; variance tracking</span>
+              </a>
+              <a href="services.html#forecasting" class="dropdown-link" role="menuitem">
+                <span class="dropdown-link-title">07. Financial Forecasting</span>
+                <span class="dropdown-link-desc">Cash flow &amp; multi-period projections</span>
+              </a>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a href="industries.html" class="nav-link" data-nav="industries.html">Industries</a>
+          </li>
+          <li class="nav-item">
+            <a href="contact.html" class="nav-link" data-nav="contact.html">Contact Us</a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="contact.html" class="btn btn-primary btn-sm">
+          Get in Touch
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
+      </div>
+
+      <button type="button" class="mobile-toggle" data-mobile-toggle aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+        <span class="hamburger-box" aria-hidden="true">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" data-mobile-drawer aria-hidden="true">
+    <nav aria-label="Mobile Navigation">
+      <ul class="mobile-nav-list">
+        <li class="mobile-nav-item">
+          <a href="index.html" class="mobile-nav-link" data-nav="index.html">Home</a>
+        </li>
+        <li class="mobile-nav-item">
+          <a href="about.html" class="mobile-nav-link" data-nav="about.html">About Us</a>
+        </li>
+        <li class="mobile-nav-item">
+          <button type="button" class="mobile-dropdown-btn" data-mobile-dropdown aria-expanded="false">
+            Services
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="mobile-submenu" data-mobile-submenu>
+            <a href="services.html">All Accounting Services</a>
+            <a href="services.html#bookkeeping">01. Bookkeeping Services</a>
+            <a href="services.html#reporting">02. Accounting &amp; Financial Reporting</a>
+            <a href="services.html#payroll">03. Payroll Management</a>
+            <a href="services.html#tax-compliance">04. Tax &amp; Compliance Support</a>
+            <a href="services.html#software">05. Accounting Software Management</a>
+            <a href="services.html#budgeting">06. Budgeting Services</a>
+            <a href="services.html#forecasting">07. Financial Forecasting</a>
+          </div>
+        </li>
+        <li class="mobile-nav-item">
+          <a href="industries.html" class="mobile-nav-link" data-nav="industries.html">Industries</a>
+        </li>
+        <li class="mobile-nav-item">
+          <a href="contact.html" class="mobile-nav-link" data-nav="contact.html">Contact Us</a>
+        </li>
+        <li class="mobile-nav-item">
+          <a href="privacy-policy.html" class="mobile-nav-link" data-nav="privacy-policy.html">Privacy Policy</a>
+        </li>
+      </ul>
+    </nav>
+
+    <div class="mobile-drawer-footer">
+      <p style="font-size: 0.85rem; color: var(--color-text-muted);">Your Trusted Partner in Accounting &amp; Financial Management.</p>
+      <a href="contact.html" class="btn btn-primary">Get in Touch</a>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- Page Header -->
+    <section class="page-header">
+      <div class="container page-header-inner reveal">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span>About Us</span>
+        </nav>
+        <h1>Structured accounting designed around business clarity.</h1>
+        <p>Amizex Accounting Solutions provides disciplined bookkeeping, reporting, payroll, and software management services for organizations seeking dependable financial order.</p>
+      </div>
+    </section>
+
+    <!-- Company Introduction & Who We Are -->
+    <section class="section section-white">
+      <div class="container about-split">
+        <div class="reveal">
+          <span class="eyebrow">Company Introduction</span>
+          <h2 class="section-title">Who We Are</h2>
+          <div class="intro-body">
+            <p>
+              Amizex Accounting Solutions is a dedicated accounting and financial management firm focused on helping businesses maintain clean, structured, and transparent financial records.
+            </p>
+            <p>
+              We partner with founders, finance leads, and operational teams across diverse sectors to establish reliable accounting workflows—combining methodical bookkeeping, clear financial reporting, payroll administration, tax documentation support, and modern cloud software management.
+            </p>
+            <p>
+              Rather than treating accounting as an isolated back-office task, we approach financial record-keeping as an essential decision-making system that gives leadership visibility into cash flow, obligations, and operational performance.
+            </p>
+          </div>
+        </div>
+
+        <div class="about-image-frame reveal">
+          <img src="assets/images/about-visual.jpg" alt="Minimalist boardroom environment reflecting the corporate consultancy approach of Amizex Accounting Solutions">
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Mission & Our Vision -->
+    <section class="section section-light">
+      <div class="container">
+        <div class="section-header-center reveal">
+          <span class="eyebrow">Purpose &amp; Direction</span>
+          <h2 class="section-title">Our Mission &amp; Vision</h2>
+          <p class="section-lead">Guided by clarity in numbers, integrity in process, and steady support for growing organizations.</p>
+        </div>
+
+        <div class="mv-grid">
+          <article class="mv-card reveal">
+            <span class="eyebrow">Our Mission</span>
+            <h3>Delivering financial clarity and operational control.</h3>
+            <p>
+              Our mission is to provide businesses with accurate, timely, and structured accounting, bookkeeping, payroll, and reporting support—removing administrative friction so leadership can make well-informed decisions with confidence.
+            </p>
+          </article>
+
+          <article class="mv-card reveal">
+            <span class="eyebrow">Our Vision</span>
+            <h3>Setting a dependable standard in modern financial management.</h3>
+            <p>
+              Our vision is to be the trusted long-term accounting partner for forward-thinking enterprises, recognized for disciplined workflows, transparent financial communication, and seamless cloud accounting practices.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Approach -->
+    <section class="section section-white">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-header-content">
+            <span class="eyebrow">Our Approach</span>
+            <h2 class="section-title">How we establish and maintain financial order.</h2>
+            <p class="section-lead">Every engagement follows three practical principles that keep your financial workflows organized and transparent.</p>
+          </div>
+        </div>
+
+        <div class="approach-grid">
+          <article class="approach-card reveal">
+            <h3>01. Process Before Software</h3>
+            <p>Cloud platforms work best when backed by clear workflows. We establish clean charts of accounts, categorization rules, and reconciliation calendars before automating routine entries.</p>
+          </article>
+
+          <article class="approach-card reveal">
+            <h3>02. Consistent Cadence</h3>
+            <p>Rather than waiting for year-end pressure, we maintain regular transaction recording, bank reconciliations, and monthly reporting cycles so records remain current.</p>
+          </article>
+
+          <article class="approach-card reveal">
+            <h3>03. Transparent Boundaries</h3>
+            <p>We define exact service deliverables, documentation responsibilities, and jurisdictional boundaries—ensuring tax and compliance support aligns strictly with applicable local rules.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Commitment -->
+    <section class="section section-light">
+      <div class="container">
+        <div class="commitment-box reveal">
+          <div>
+            <span class="eyebrow" style="color: var(--color-silver-grey);">Our Commitment</span>
+            <h2>Accountable stewardship of your financial workflows.</h2>
+            <p style="color: #cfcfcf; margin-top: 1rem;">
+              Every document, reconciliation, and financial report is handled with strict confidentiality, structured verification, and straightforward communication.
+            </p>
+          </div>
+
+          <div class="commitment-points">
+            <div class="commitment-point">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <p><strong style="color: #ffffff;">Confidentiality &amp; Data Care:</strong> Financial records and payroll data are managed under strict internal access discipline.</p>
+            </div>
+            <div class="commitment-point">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <p><strong style="color: #ffffff;">Clear, Honest Scope:</strong> No exaggerated claims or unverified credentials—only dependable execution across defined accounting services.</p>
+            </div>
+            <div class="commitment-point">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <p><strong style="color: #ffffff;">Jurisdictional Compliance Respect:</strong> Tax documentation and preparation support operate strictly within applicable regional rules and authorization requirements.</p>
+            </div>
+            <div class="commitment-point">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <p><strong style="color: #ffffff;">Responsive Partnership:</strong> Timely updates, clear explanations of financial reports, and proactive coordination with your team.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section class="cta-banner">
+      <div class="container cta-banner-inner reveal">
+        <div class="cta-banner-copy">
+          <h2>Explore how Amizex can support your finance function.</h2>
+          <p>Review our seven core service categories or speak directly with our team about your business requirements.</p>
+        </div>
+        <div class="cta-banner-actions">
+          <a href="services.html" class="btn btn-white">Explore Our Services</a>
+          <a href="contact.html" class="btn btn-outline-light">Get in Touch</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo" aria-label="Amizex Accounting Solutions">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M4 20L12 4L20 20" />
+                <path d="M7.5 14.5H16.5" />
+              </svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-name">AMIZEX</span>
+              <span class="brand-sub">Accounting Solutions</span>
+            </span>
+          </a>
+          <p class="footer-tagline">
+            Your Trusted Partner in Accounting &amp; Financial Management. Delivering clarity, control, and confidence for modern businesses.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Our Services</a></li>
+            <li><a href="industries.html">Industries We Serve</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Core Services</h3>
+          <ul class="footer-links">
+            <li><a href="services.html#bookkeeping">Bookkeeping Services</a></li>
+            <li><a href="services.html#reporting">Accounting &amp; Financial Reporting</a></li>
+            <li><a href="services.html#payroll">Payroll Management</a></li>
+            <li><a href="services.html#tax-compliance">Tax &amp; Compliance Support</a></li>
+            <li><a href="services.html#software">Accounting Software Management</a></li>
+            <li><a href="services.html#budgeting">Budgeting Services</a></li>
+            <li><a href="services.html#forecasting">Financial Forecasting</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Contact (Placeholder)</h3>
+          <ul class="footer-contact-list">
+            <li>Email: contact@amizex-placeholder.example</li>
+            <li>Phone: +00 (000) 000-0000</li>
+            <li>Office: [Placeholder Suite, Business District]</li>
+            <li>Hours: Mon – Fri, 09:00 – 18:00</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span data-current-year>2026</span> Amizex Accounting Solutions. All rights reserved.</p>
+        <div class="footer-legal-links">
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <a href="services.html#tax-compliance">Compliance Notice</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" data-back-to-top aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amizex Accounting Solutions | Your Trusted Partner in Accounting &amp; Financial Management</title>
+  <meta name="description" content="Professional accounting, bookkeeping and financial management solutions designed to bring clarity, control and confidence to your business finances.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Amizex Accounting Solutions Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M4 20L12 4L20 20" />
+            <path d="M7.5 14.5H16.5" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">AMIZEX</span>
+          <span class="brand-sub">Accounting Solutions</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="index.html" class="nav-link" data-nav="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a href="about.html" class="nav-link" data-nav="about.html">About Us</a>
+          </li>
+          <li class="nav-item" data-dropdown>
+            <button type="button" class="nav-link nav-dropdown-toggle" data-dropdown-toggle data-nav="services.html" aria-expanded="false" aria-haspopup="true">
+              Services
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="dropdown-menu" role="menu">
+              <a href="services.html" class="dropdown-link" role="menuitem">
+                <span class="dropdown-link-title">All Accounting Services</span>
+                <span class="dropdown-link-desc">Complete 7-pillar service overview</span>
+              </a>
+              <div class="dropdown-divider"></div>
+              <a href="services.html#bookkeeping" class="dropdown-link" role="menuitem">
+                <span class="dropdown-link-title">01. Bookkeeping Services</span>
+                <span class="dropdown-link-desc">Daily records, AP/AR &amp; reconciliations</span>
+              </a>
+              <a href="services.html#reporting" class="dropdown-link" role="menuitem">
+                <span class="dropdown-link-title">02. Accounting &amp; Financial Reporting</span>
+                <span class="dropdown-link-desc">P&amp;L, balance sheets &amp; cash flow</span>
+              </a>
+              <a href="services.html#payroll" class="dropdown-link" role="menuitem">
+                <span class="dropdown-link-title">03. Payroll Management</span>
+                <span class="dropdown-link-desc">Salary processing, payslips &amp; reporting</span>
+              </a>
+              <a href="services.html#tax-compliance" class="dropdown-link" role="menuitem">
+                <span class="dropdown-link-title">04. Tax &amp; Compliance Support</span>
+                <span class="dropdown-link-desc">Documentation &amp; return preparation support</span>
+              </a>
+              <a href="services.html#software" class="dropdown-link" role="menuitem">
+                <span class="dropdown-link-title">05. Accounting Software Management</span>
+                <span class="dropdown-link-desc">QuickBooks Online, Xero &amp; Zoho Books</span>
+              </a>
+              <a href="services.html#budgeting" class="dropdown-link" role="menuitem">
+                <span class="dropdown-link-title">06. Budgeting Services</span>
+                <span class="dropdown-link-desc">Operating budgets &amp; variance tracking</span>
+              </a>
+              <a href="services.html#forecasting" class="dropdown-link" role="menuitem">
+                <span class="dropdown-link-title">07. Financial Forecasting</span>
+                <span class="dropdown-link-desc">Cash flow &amp; multi-period projections</span>
+              </a>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a href="industries.html" class="nav-link" data-nav="industries.html">Industries</a>
+          </li>
+          <li class="nav-item">
+            <a href="contact.html" class="nav-link" data-nav="contact.html">Contact Us</a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="contact.html" class="btn btn-primary btn-sm">
+          Get in Touch
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
+      </div>
+
+      <button type="button" class="mobile-toggle" data-mobile-toggle aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+        <span class="hamburger-box" aria-hidden="true">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" data-mobile-drawer aria-hidden="true">
+    <nav aria-label="Mobile Navigation">
+      <ul class="mobile-nav-list">
+        <li class="mobile-nav-item">
+          <a href="index.html" class="mobile-nav-link" data-nav="index.html">Home</a>
+        </li>
+        <li class="mobile-nav-item">
+          <a href="about.html" class="mobile-nav-link" data-nav="about.html">About Us</a>
+        </li>
+        <li class="mobile-nav-item">
+          <button type="button" class="mobile-dropdown-btn" data-mobile-dropdown aria-expanded="false">
+            Services
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="mobile-submenu" data-mobile-submenu>
+            <a href="services.html">All Accounting Services</a>
+            <a href="services.html#bookkeeping">01. Bookkeeping Services</a>
+            <a href="services.html#reporting">02. Accounting &amp; Financial Reporting</a>
+            <a href="services.html#payroll">03. Payroll Management</a>
+            <a href="services.html#tax-compliance">04. Tax &amp; Compliance Support</a>
+            <a href="services.html#software">05. Accounting Software Management</a>
+            <a href="services.html#budgeting">06. Budgeting Services</a>
+            <a href="services.html#forecasting">07. Financial Forecasting</a>
+          </div>
+        </li>
+        <li class="mobile-nav-item">
+          <a href="industries.html" class="mobile-nav-link" data-nav="industries.html">Industries</a>
+        </li>
+        <li class="mobile-nav-item">
+          <a href="contact.html" class="mobile-nav-link" data-nav="contact.html">Contact Us</a>
+        </li>
+        <li class="mobile-nav-item">
+          <a href="privacy-policy.html" class="mobile-nav-link" data-nav="privacy-policy.html">Privacy Policy</a>
+        </li>
+      </ul>
+    </nav>
+
+    <div class="mobile-drawer-footer">
+      <p style="font-size: 0.85rem; color: var(--color-text-muted);">Your Trusted Partner in Accounting &amp; Financial Management.</p>
+      <a href="contact.html" class="btn btn-primary">Get in Touch</a>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero section-dark">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <span class="hero-tagline">
+            <span class="hero-tagline-dot" aria-hidden="true"></span>
+            Your Trusted Partner in Accounting &amp; Financial Management.
+          </span>
+          <h1 class="hero-title">Smarter Accounting. Stronger Businesses.</h1>
+          <p class="hero-description">
+            Professional accounting, bookkeeping and financial management solutions designed to bring clarity, control and confidence to your business finances.
+          </p>
+          <div class="hero-actions">
+            <a href="services.html" class="btn btn-white">
+              Explore Our Services
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="contact.html" class="btn btn-outline-light">
+              Get in Touch
+            </a>
+          </div>
+
+          <div class="hero-pillars">
+            <div>
+              <p class="hero-pillar-label">Structured Ledgers</p>
+              <p class="hero-pillar-text">Accurate daily transaction recording and bank reconciliation.</p>
+            </div>
+            <div>
+              <p class="hero-pillar-label">Executive Reporting</p>
+              <p class="hero-pillar-text">Decision-ready P&amp;L, balance sheet, and cash flow clarity.</p>
+            </div>
+            <div>
+              <p class="hero-pillar-label">Cloud Platforms</p>
+              <p class="hero-pillar-text">Dedicated management across QuickBooks Online, Xero, and Zoho Books.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual-wrap reveal">
+          <div class="hero-image-frame">
+            <img src="assets/images/hero-visual.jpg" alt="Minimalist monochrome corporate accounting desk representing Amizex Accounting Solutions">
+            <div class="hero-image-overlay" aria-hidden="true"></div>
+            <div class="hero-ledger-card">
+              <div class="hero-ledger-top">
+                <span class="hero-ledger-title">Financial Control Framework</span>
+                <span class="hero-ledger-badge">Structured Workflow</span>
+              </div>
+              <div class="hero-ledger-rows">
+                <div>
+                  <div class="ledger-metric-label">Bookkeeping</div>
+                  <div class="ledger-metric-value">Reconciled</div>
+                </div>
+                <div>
+                  <div class="ledger-metric-label">Reporting</div>
+                  <div class="ledger-metric-value">Monthly &amp; Annual</div>
+                </div>
+                <div>
+                  <div class="ledger-metric-label">Cloud Stack</div>
+                  <div class="ledger-metric-value">QBO · Xero · Zoho</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Introduction to Amizex -->
+    <section class="section section-white" id="introduction">
+      <div class="container intro-grid">
+        <div class="reveal">
+          <span class="eyebrow">Introduction to Amizex</span>
+          <h2 class="section-title">Precision financial structure built for modern enterprises.</h2>
+          <div class="intro-highlight-box">
+            <p>Consistent records, transparent reporting, and dependable financial processes form the backbone of every resilient business.</p>
+          </div>
+        </div>
+
+        <div class="intro-body reveal">
+          <p>
+            Amizex Accounting Solutions delivers disciplined bookkeeping, financial reporting, payroll administration, tax documentation support, and cloud accounting software management for growing organizations across international markets.
+          </p>
+          <p>
+            We replace fragmented spreadsheets and reactive month-end scrambles with systematic accounting workflows. By maintaining clean general ledgers and timely financial statements, we equip business leaders with reliable numbers to manage cash flow, evaluate performance, and plan sustainable growth.
+          </p>
+
+          <div class="intro-metrics">
+            <div class="intro-metric-item">
+              <h3>End-to-End Scope</h3>
+              <p>Seven integrated service pillars covering daily ledgers, reporting, payroll, tax support, cloud systems, budgeting, and forecasting.</p>
+            </div>
+            <div class="intro-metric-item">
+              <h3>Process Discipline</h3>
+              <p>Standardized checklists, documented reconciliations, and clear monthly reporting schedules.</p>
+            </div>
+          </div>
+
+          <div style="margin-top: 2rem;">
+            <a href="about.html" class="btn btn-outline-dark">
+              Discover About Amizex
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Five Interactive Service Cards -->
+    <section class="section section-light" id="services">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-header-content">
+            <span class="eyebrow">Our Services</span>
+            <h2 class="section-title">Comprehensive financial &amp; accounting capabilities.</h2>
+            <p class="section-lead">Select any service pillar below to inspect its core deliverables, or explore our full service specifications.</p>
+          </div>
+          <a href="services.html" class="btn btn-primary">
+            View Full Services
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+        </div>
+
+        <div class="services-interactive-layout">
+          <div class="services-cards-grid reveal" role="tablist" aria-label="Amizex Accounting Services">
+            <button type="button" class="service-card is-selected" role="tab" aria-selected="true" data-service-card="bookkeeping">
+              <div class="service-card-main">
+                <div class="service-card-top">
+                  <span class="service-num">01</span>
+                  <span class="service-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                      <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                      <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                    </svg>
+                  </span>
+                </div>
+                <div>
+                  <h3 class="service-card-title">Bookkeeping Services</h3>
+                  <p class="service-card-summary">Daily transaction recording, reconciliations, and AP/AR ledgers.</p>
+                </div>
+              </div>
+              <span class="service-card-cue">Inspect &rarr;</span>
+            </button>
+
+            <button type="button" class="service-card" role="tab" aria-selected="false" data-service-card="reporting">
+              <div class="service-card-main">
+                <div class="service-card-top">
+                  <span class="service-num">02</span>
+                  <span class="service-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                      <line x1="18" y1="20" x2="18" y2="10"></line>
+                      <line x1="12" y1="20" x2="12" y2="4"></line>
+                      <line x1="6" y1="20" x2="6" y2="14"></line>
+                    </svg>
+                  </span>
+                </div>
+                <div>
+                  <h3 class="service-card-title">Accounting &amp; Financial Reporting</h3>
+                  <p class="service-card-summary">Structured P&amp;L statements, balance sheets, and cash flow reports.</p>
+                </div>
+              </div>
+              <span class="service-card-cue">Inspect &rarr;</span>
+            </button>
+
+            <button type="button" class="service-card" role="tab" aria-selected="false" data-service-card="payroll">
+              <div class="service-card-main">
+                <div class="service-card-top">
+                  <span class="service-num">03</span>
+                  <span class="service-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                      <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                      <circle cx="9" cy="7" r="4"></circle>
+                      <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                      <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                    </svg>
+                  </span>
+                </div>
+                <div>
+                  <h3 class="service-card-title">Payroll Management</h3>
+                  <p class="service-card-summary">Accurate salary processing, payslip preparation, and payroll ledgers.</p>
+                </div>
+              </div>
+              <span class="service-card-cue">Inspect &rarr;</span>
+            </button>
+
+            <button type="button" class="service-card" role="tab" aria-selected="false" data-service-card="tax">
+              <div class="service-card-main">
+                <div class="service-card-top">
+                  <span class="service-num">04</span>
+                  <span class="service-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                      <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                      <polyline points="14 2 14 8 20 8"></polyline>
+                      <line x1="16" y1="13" x2="8" y2="13"></line>
+                      <line x1="16" y1="17" x2="8" y2="17"></line>
+                    </svg>
+                  </span>
+                </div>
+                <div>
+                  <h3 class="service-card-title">Tax &amp; Compliance Support</h3>
+                  <p class="service-card-summary">Organized tax documentation, records, and administrative support.</p>
+                </div>
+              </div>
+              <span class="service-card-cue">Inspect &rarr;</span>
+            </button>
+
+            <button type="button" class="service-card" role="tab" aria-selected="false" data-service-card="software">
+              <div class="service-card-main">
+                <div class="service-card-top">
+                  <span class="service-num">05</span>
+                  <span class="service-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                      <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                      <line x1="8" y1="21" x2="16" y2="21"></line>
+                      <line x1="12" y1="17" x2="12" y2="21"></line>
+                    </svg>
+                  </span>
+                </div>
+                <div>
+                  <h3 class="service-card-title">Accounting Software Management</h3>
+                  <p class="service-card-summary">Setup, migration, and management for QBO, Xero, and Zoho Books.</p>
+                </div>
+              </div>
+              <span class="service-card-cue">Inspect &rarr;</span>
+            </button>
+
+            <button type="button" class="service-card" role="tab" aria-selected="false" data-service-card="budgeting">
+              <div class="service-card-main">
+                <div class="service-card-top">
+                  <span class="service-num">06</span>
+                  <span class="service-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                      <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+                      <line x1="3" y1="10" x2="21" y2="10"></line>
+                      <line x1="9" y1="10" x2="9" y2="20"></line>
+                    </svg>
+                  </span>
+                </div>
+                <div>
+                  <h3 class="service-card-title">Budgeting Services</h3>
+                  <p class="service-card-summary">Annual operating budgets, cost-center plans, and variance tracking.</p>
+                </div>
+              </div>
+              <span class="service-card-cue">Inspect &rarr;</span>
+            </button>
+
+            <button type="button" class="service-card" role="tab" aria-selected="false" data-service-card="forecasting">
+              <div class="service-card-main">
+                <div class="service-card-top">
+                  <span class="service-num">07</span>
+                  <span class="service-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                      <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
+                      <polyline points="17 6 23 6 23 12"></polyline>
+                    </svg>
+                  </span>
+                </div>
+                <div>
+                  <h3 class="service-card-title">Financial Forecasting</h3>
+                  <p class="service-card-summary">Cash flow projections, rolling forecasts, and scenario modeling.</p>
+                </div>
+              </div>
+              <span class="service-card-cue">Inspect &rarr;</span>
+            </button>
+          </div>
+
+          <!-- Dynamic Service Detail Panel controlled by JS -->
+          <div class="service-detail-panel reveal" data-service-panel aria-live="polite">
+            <div class="service-detail-meta">
+              <span class="service-detail-code" data-panel-code>Service Pillar 01</span>
+              <h3 class="service-detail-title" data-panel-title>Bookkeeping Services</h3>
+              <p class="service-detail-desc" data-panel-desc>
+                Consistent, accurate day-to-day bookkeeping designed to keep your general ledger reconciled, audit-ready, and easy to understand every week of the year.
+              </p>
+              <div class="service-detail-note" data-panel-note hidden></div>
+              <div>
+                <a href="services.html#bookkeeping" class="btn btn-primary btn-sm" data-panel-link>
+                  Explore Service Details
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+            <div class="service-detail-list-wrap">
+              <h4>Included Deliverables</h4>
+              <ul class="service-deliverables" data-panel-list>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Daily Transaction Recording
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Income &amp; Expense Tracking
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Bank Reconciliation
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Accounts Payable &amp; Receivable
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Monthly Bookkeeping
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Amizex -->
+    <section class="section section-white" id="why-amizex">
+      <div class="container why-grid">
+        <div class="why-sticky reveal">
+          <span class="eyebrow">Why Choose Amizex</span>
+          <h2 class="section-title">Built on clarity, consistency, and accountability.</h2>
+          <p class="section-lead">
+            Financial management requires more than software access—it demands structured oversight, timely execution, and clear communication tailored to how modern companies operate.
+          </p>
+          <div style="margin-top: 2rem;">
+            <a href="contact.html" class="btn btn-outline-dark">Schedule a Consultation</a>
+          </div>
+        </div>
+
+        <div class="why-list">
+          <article class="why-card reveal">
+            <div class="why-card-num">01 / PRECISION</div>
+            <h3>Methodical Accuracy</h3>
+            <p>Every transaction, reconciliation, and ledger adjustment follows documented verification checkpoints to minimize reporting discrepancies.</p>
+          </article>
+
+          <article class="why-card reveal">
+            <div class="why-card-num">02 / TRANSPARENCY</div>
+            <h3>Clear Financial Visibility</h3>
+            <p>We translate raw accounting data into structured monthly reports that make revenue, expenses, and cash position immediately clear.</p>
+          </article>
+
+          <article class="why-card reveal">
+            <div class="why-card-num">03 / TECHNOLOGY</div>
+            <h3>Cloud-Native Workflows</h3>
+            <p>Seamless operation inside leading cloud accounting platforms including QuickBooks Online, Xero, and Zoho Books.</p>
+          </article>
+
+          <article class="why-card reveal">
+            <div class="why-card-num">04 / GOVERNANCE</div>
+            <h3>Jurisdiction-Aware Support</h3>
+            <p>All tax and compliance support workflows are structured carefully to align with applicable local rules and professional authorization boundaries.</p>
+          </article>
+
+          <article class="why-card reveal">
+            <div class="why-card-num">05 / SCALABILITY</div>
+            <h3>Adaptable Engagement</h3>
+            <p>Whether managing early-stage ledgers or multi-department reporting, our support scales alongside your operational volume.</p>
+          </article>
+
+          <article class="why-card reveal">
+            <div class="why-card-num">06 / RELIABILITY</div>
+            <h3>Dependable Cadence</h3>
+            <p>Predictable month-end closes, organized documentation trails, and responsive communication without unnecessary complexity.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Industries We Serve -->
+    <section class="section section-light" id="industries">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-header-content">
+            <span class="eyebrow">Industries We Serve</span>
+            <h2 class="section-title">Tailored financial workflows across seven core sectors.</h2>
+            <p class="section-lead">Different business models generate distinct transaction patterns. We structure charts of accounts and reporting around your operational reality.</p>
+          </div>
+          <a href="industries.html" class="btn btn-outline-dark">Explore All Industries</a>
+        </div>
+
+        <div class="industries-grid">
+          <article class="industry-card reveal">
+            <div class="industry-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <circle cx="9" cy="21" r="1"></circle>
+                <circle cx="20" cy="21" r="1"></circle>
+                <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+              </svg>
+            </div>
+            <h3>E-commerce Businesses</h3>
+            <p>High-volume order reconciliation, payment gateway settlements, refund tracking, and multi-channel revenue categorization.</p>
+            <a href="industries.html#ecommerce" class="industry-link">
+              Industry Focus
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </article>
+
+          <article class="industry-card reveal">
+            <div class="industry-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                <polyline points="9 22 9 12 15 12 15 22"></polyline>
+              </svg>
+            </div>
+            <h3>Retail Businesses</h3>
+            <p>POS settlement reconciliation, supplier payables, margin tracking, and structured store-level expense reporting.</p>
+            <a href="industries.html#retail" class="industry-link">
+              Industry Focus
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </article>
+
+          <article class="industry-card reveal">
+            <div class="industry-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+              </svg>
+            </div>
+            <h3>Startups</h3>
+            <p>Clean initial chart of accounts setup, burn-rate visibility, monthly cash flow statements, and cloud software architecture.</p>
+            <a href="industries.html#startups" class="industry-link">
+              Industry Focus
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </article>
+
+          <article class="industry-card reveal">
+            <div class="industry-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                <path d="M3 9h18"></path>
+                <path d="M9 21V9"></path>
+              </svg>
+            </div>
+            <h3>Digital Agencies</h3>
+            <p>Retainer invoicing, accounts receivable follow-through, contractor payroll coordination, and project profitability tracking.</p>
+            <a href="industries.html#agencies" class="industry-link">
+              Industry Focus
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </article>
+
+          <article class="industry-card reveal">
+            <div class="industry-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+              </svg>
+            </div>
+            <h3>Professional Services</h3>
+            <p>Client billing cycles, expense allocation, payroll administration, and clear annual financial statement preparation.</p>
+            <a href="industries.html#professional-services" class="industry-link">
+              Industry Focus
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </article>
+
+          <article class="industry-card reveal">
+            <div class="industry-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M3 21h18"></path>
+                <path d="M5 21V7l8-4v18"></path>
+                <path d="M19 21V11l-6-4"></path>
+              </svg>
+            </div>
+            <h3>Small &amp; Medium Enterprises</h3>
+            <p>Full-cycle bookkeeping, regular bank reconciliations, payroll management, and structured monthly reporting packages.</p>
+            <a href="industries.html#sme" class="industry-link">
+              Industry Focus
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </article>
+
+          <article class="industry-card industry-card-wide reveal">
+            <div class="industry-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+              </svg>
+            </div>
+            <div>
+              <h3>Healthcare</h3>
+              <p>Structured bookkeeping, multi-payer settlement reconciliation, clinical staff payroll, departmental budgeting, and cash flow forecasting for medical practices, clinics, and healthcare providers.</p>
+            </div>
+            <a href="industries.html#healthcare" class="industry-link">
+              Industry Focus
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Four-Step Working Process -->
+    <section class="section section-white" id="process">
+      <div class="container">
+        <div class="section-header-center reveal">
+          <span class="eyebrow">How We Work</span>
+          <h2 class="section-title">A four-step operational process.</h2>
+          <p class="section-lead">From initial onboarding to monthly financial close, our structured methodology keeps your accounts organized and predictable.</p>
+        </div>
+
+        <div class="process-grid">
+          <article class="process-step reveal">
+            <div class="process-step-header">
+              <span class="process-number">01</span>
+              <span class="process-step-tag">Assessment</span>
+            </div>
+            <h3>Discovery &amp; Review</h3>
+            <p>We evaluate your current bookkeeping status, transaction volume, reporting expectations, and existing software environment.</p>
+          </article>
+
+          <article class="process-step reveal">
+            <div class="process-step-header">
+              <span class="process-number">02</span>
+              <span class="process-step-tag">Configuration</span>
+            </div>
+            <h3>System Setup &amp; Migration</h3>
+            <p>We structure your chart of accounts, migrate historical records if needed, and align QuickBooks Online, Xero, or Zoho Books.</p>
+          </article>
+
+          <article class="process-step reveal">
+            <div class="process-step-header">
+              <span class="process-number">03</span>
+              <span class="process-step-tag">Execution</span>
+            </div>
+            <h3>Ongoing Recording &amp; Payroll</h3>
+            <p>Daily transactions, AP/AR tracking, bank reconciliations, payroll calculations, and supporting tax records are maintained consistently.</p>
+          </article>
+
+          <article class="process-step reveal">
+            <div class="process-step-header">
+              <span class="process-number">04</span>
+              <span class="process-step-tag">Clarity</span>
+            </div>
+            <h3>Reporting &amp; Review</h3>
+            <p>You receive clear monthly and annual financial statements—Profit &amp; Loss, Balance Sheet, and Cash Flow—for informed decisions.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Frequently Asked Questions -->
+    <section class="section section-light" id="faq">
+      <div class="container faq-layout">
+        <div class="reveal">
+          <span class="eyebrow">FAQ</span>
+          <h2 class="section-title">Frequently Asked Questions.</h2>
+          <p class="section-lead">Clear answers on how Amizex Accounting Solutions integrates with your business operations and financial systems.</p>
+          <div style="margin-top: 2rem;">
+            <a href="contact.html" class="btn btn-primary btn-sm">Ask a Specific Question</a>
+          </div>
+        </div>
+
+        <div class="faq-list reveal" data-faq-list>
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="true" aria-controls="faq-1" id="faq-btn-1">
+              Which accounting software platforms does Amizex support?
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-answer" id="faq-1" role="region" aria-labelledby="faq-btn-1">
+              <div class="faq-answer-inner">
+                We specialize in managing cloud accounting workflows across QuickBooks Online, Xero, and Zoho Books—including initial software setup, historical data migration, bank feed configuration, reconciliation, and structured financial reporting.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-2" id="faq-btn-2">
+              How do you handle Tax &amp; Compliance Support across different regions?
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-answer" id="faq-2" role="region" aria-labelledby="faq-btn-2">
+              <div class="faq-answer-inner">
+                Our Tax &amp; Compliance Support covers organized tax documentation, tax return preparation support, tax record management, compliance documentation, and tax administrative support. All tax-related services are provided strictly subject to applicable jurisdictional rules and professional authorization requirements.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-3" id="faq-btn-3">
+              Can we engage Amizex solely for bookkeeping or combine multiple services?
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-answer" id="faq-3" role="region" aria-labelledby="faq-btn-3">
+              <div class="faq-answer-inner">
+                Yes. Engagements are modular—you can start with dedicated monthly bookkeeping or software migration, or combine bookkeeping, financial reporting, payroll management, and tax administrative support into one cohesive workflow.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-4" id="faq-btn-4">
+              What financial reports are included in your monthly reporting cycle?
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-answer" id="faq-4" role="region" aria-labelledby="faq-btn-4">
+              <div class="faq-answer-inner">
+                Our Accounting &amp; Financial Reporting service delivers Profit &amp; Loss Statements, Balance Sheets, Cash Flow Statements, financial analysis summaries, and consolidated monthly and annual reports tailored to management review.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-5" id="faq-btn-5">
+              How is onboarding handled if our existing records are behind or disorganized?
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-answer" id="faq-5" role="region" aria-labelledby="faq-btn-5">
+              <div class="faq-answer-inner">
+                During Step 01 (Discovery &amp; Review), we assess historical gaps, categorize unrecorded transactions, reconcile prior bank statements, and establish a clean opening baseline before transitioning into your regular monthly cadence.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Strong Contact CTA -->
+    <section class="cta-banner">
+      <div class="container cta-banner-inner reveal">
+        <div class="cta-banner-copy">
+          <h2>Ready for clearer books and stronger financial control?</h2>
+          <p>Partner with Amizex Accounting Solutions to establish disciplined bookkeeping, accurate reporting, and reliable cloud accounting management.</p>
+        </div>
+        <div class="cta-banner-actions">
+          <a href="contact.html" class="btn btn-white">
+            Get in Touch
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+          <a href="services.html" class="btn btn-outline-light">Explore Our Services</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Professional Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo" aria-label="Amizex Accounting Solutions">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M4 20L12 4L20 20" />
+                <path d="M7.5 14.5H16.5" />
+              </svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-name">AMIZEX</span>
+              <span class="brand-sub">Accounting Solutions</span>
+            </span>
+          </a>
+          <p class="footer-tagline">
+            Your Trusted Partner in Accounting &amp; Financial Management. Delivering clarity, control, and confidence for modern businesses.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Our Services</a></li>
+            <li><a href="industries.html">Industries We Serve</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Core Services</h3>
+          <ul class="footer-links">
+            <li><a href="services.html#bookkeeping">Bookkeeping Services</a></li>
+            <li><a href="services.html#reporting">Accounting &amp; Financial Reporting</a></li>
+            <li><a href="services.html#payroll">Payroll Management</a></li>
+            <li><a href="services.html#tax-compliance">Tax &amp; Compliance Support</a></li>
+            <li><a href="services.html#software">Accounting Software Management</a></li>
+            <li><a href="services.html#budgeting">Budgeting Services</a></li>
+            <li><a href="services.html#forecasting">Financial Forecasting</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Contact (Placeholder)</h3>
+          <ul class="footer-contact-list">
+            <li>Email: contact@amizex-placeholder.example</li>
+            <li>Phone: +00 (000) 000-0000</li>
+            <li>Office: [Placeholder Suite, Business District]</li>
+            <li>Hours: Mon – Fri, 09:00 – 18:00</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span data-current-year>2026</span> Amizex Accounting Solutions. All rights reserved.</p>
+        <div class="footer-legal-links">
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <a href="services.html#tax-compliance">Compliance Notice</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button type="button" class="back-to-top" data-back-to-top aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

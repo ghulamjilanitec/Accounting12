@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Amizex Accounting Solutions</title>
+  <meta name="description" content="Get in touch with Amizex Accounting Solutions for bookkeeping, financial reporting, payroll management, tax support, accounting software management, budgeting, and forecasting.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Amizex Accounting Solutions Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M4 20L12 4L20 20" />
+            <path d="M7.5 14.5H16.5" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">AMIZEX</span>
+          <span class="brand-sub">Accounting Solutions</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="index.html" class="nav-link" data-nav="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a href="about.html" class="nav-link" data-nav="about.html">About Us</a>
+          </li>
+          <li class="nav-item" data-dropdown>
+            <button type="button" class="nav-link nav-dropdown-toggle" data-dropdown-toggle data-nav="services.html" aria-expanded="false" aria-haspopup="true">
+              Services
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="dropdown-menu" role="menu">
+              <a href="services.html" class="dropdown-link" role="menuitem">
+                <span class="dropdown-link-title">All Accounting Services</span>
+                <span class="dropdown-link-desc">Complete 7-pillar service overview</span>
+              </a>
+              <div class="dropdown-divider"></div>
+              <a href="services.html#bookkeeping" class="dropdown-link" role="menuitem">
+                <span class="dropdown-link-title">01. Bookkeeping Services</span>
+                <span class="dropdown-link-desc">Daily records, AP/AR &amp; reconciliations</span>
+              </a>
+              <a href="services.html#reporting" class="dropdown-link" role="menuitem">
+                <span class="dropdown-link-title">02. Accounting &amp; Financial Reporting</span>
+                <span class="dropdown-link-desc">P&amp;L, balance sheets &amp; cash flow</span>
+              </a>
+              <a href="services.html#payroll" class="dropdown-link" role="menuitem">
+                <span class="dropdown-link-title">03. Payroll Management</span>
+                <span class="dropdown-link-desc">Salary processing, payslips &amp; reporting</span>
+              </a>
+              <a href="services.html#tax-compliance" class="dropdown-link" role="menuitem">
+                <span class="dropdown-link-title">04. Tax &amp; Compliance Support</span>
+                <span class="dropdown-link-desc">Documentation &amp; return preparation support</span>
+              </a>
+              <a href="services.html#software" class="dropdown-link" role="menuitem">
+                <span class="dropdown-link-title">05. Accounting Software Management</span>
+                <span class="dropdown-link-desc">QuickBooks Online, Xero &amp; Zoho Books</span>
+              </a>
+              <a href="services.html#budgeting" class="dropdown-link" role="menuitem">
+                <span class="dropdown-link-title">06. Budgeting Services</span>
+                <span class="dropdown-link-desc">Operating budgets &amp; variance tracking</span>
+              </a>
+              <a href="services.html#forecasting" class="dropdown-link" role="menuitem">
+                <span class="dropdown-link-title">07. Financial Forecasting</span>
+                <span class="dropdown-link-desc">Cash flow &amp; multi-period projections</span>
+              </a>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a href="industries.html" class="nav-link" data-nav="industries.html">Industries</a>
+          </li>
+          <li class="nav-item">
+            <a href="contact.html" class="nav-link" data-nav="contact.html">Contact Us</a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="contact.html" class="btn btn-primary btn-sm">
+          Get in Touch
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
+      </div>
+
+      <button type="button" class="mobile-toggle" data-mobile-toggle aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+        <span class="hamburger-box" aria-hidden="true">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" data-mobile-drawer aria-hidden="true">
+    <nav aria-label="Mobile Navigation">
+      <ul class="mobile-nav-list">
+        <li class="mobile-nav-item">
+          <a href="index.html" class="mobile-nav-link" data-nav="index.html">Home</a>
+        </li>
+        <li class="mobile-nav-item">
+          <a href="about.html" class="mobile-nav-link" data-nav="about.html">About Us</a>
+        </li>
+        <li class="mobile-nav-item">
+          <button type="button" class="mobile-dropdown-btn" data-mobile-dropdown aria-expanded="false">
+            Services
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="mobile-submenu" data-mobile-submenu>
+            <a href="services.html">All Accounting Services</a>
+            <a href="services.html#bookkeeping">01. Bookkeeping Services</a>
+            <a href="services.html#reporting">02. Accounting &amp; Financial Reporting</a>
+            <a href="services.html#payroll">03. Payroll Management</a>
+            <a href="services.html#tax-compliance">04. Tax &amp; Compliance Support</a>
+            <a href="services.html#software">05. Accounting Software Management</a>
+            <a href="services.html#budgeting">06. Budgeting Services</a>
+            <a href="services.html#forecasting">07. Financial Forecasting</a>
+          </div>
+        </li>
+        <li class="mobile-nav-item">
+          <a href="industries.html" class="mobile-nav-link" data-nav="industries.html">Industries</a>
+        </li>
+        <li class="mobile-nav-item">
+          <a href="contact.html" class="mobile-nav-link" data-nav="contact.html">Contact Us</a>
+        </li>
+        <li class="mobile-nav-item">
+          <a href="privacy-policy.html" class="mobile-nav-link" data-nav="privacy-policy.html">Privacy Policy</a>
+        </li>
+      </ul>
+    </nav>
+
+    <div class="mobile-drawer-footer">
+      <p style="font-size: 0.85rem; color: var(--color-text-muted);">Your Trusted Partner in Accounting &amp; Financial Management.</p>
+      <a href="contact.html" class="btn btn-primary">Get in Touch</a>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- Page Header -->
+    <section class="page-header">
+      <div class="container page-header-inner reveal">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span>Contact Us</span>
+        </nav>
+        <h1>Start a conversation about your financial workflow.</h1>
+        <p>Tell us about your company, current accounting software, and required services. Our team will review your inquiry and follow up with clear next steps.</p>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-light">
+      <div class="container contact-grid">
+        <!-- Left Info Panel (Clearly Placeholder Details) -->
+        <aside class="contact-info-panel reveal" aria-label="Contact Details">
+          <div>
+            <span class="eyebrow" style="color: var(--color-silver-grey);">Direct Channels</span>
+            <h2>Amizex Accounting Solutions</h2>
+            <p>Your Trusted Partner in Accounting &amp; Financial Management.</p>
+            <span class="placeholder-badge">Placeholder Contact Details</span>
+          </div>
+
+          <div class="contact-detail-list">
+            <div class="contact-detail-item">
+              <div class="contact-detail-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </div>
+              <div>
+                <div class="contact-detail-label">Business Email (Placeholder)</div>
+                <div class="contact-detail-value">contact@amizex-placeholder.example</div>
+              </div>
+            </div>
+
+            <div class="contact-detail-item">
+              <div class="contact-detail-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </div>
+              <div>
+                <div class="contact-detail-label">Telephone (Placeholder)</div>
+                <div class="contact-detail-value">+00 (000) 000-0000</div>
+              </div>
+            </div>
+
+            <div class="contact-detail-item">
+              <div class="contact-detail-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <div>
+                <div class="contact-detail-label">Office Address (Placeholder)</div>
+                <div class="contact-detail-value">[Placeholder Suite 400, Financial Tower, Business District]</div>
+              </div>
+            </div>
+
+            <div class="contact-detail-item">
+              <div class="contact-detail-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+              </div>
+              <div>
+                <div class="contact-detail-label">Consultation Hours (Placeholder)</div>
+                <div class="contact-detail-value">Monday – Friday, 09:00 – 18:00</div>
+              </div>
+            </div>
+          </div>
+
+          <p style="font-size: 0.82rem; color: var(--color-silver-grey); border-top: 1px solid var(--color-border-dark); padding-top: 1.25rem;">
+            Note: Tax and compliance support inquiries are assessed subject to applicable jurisdictional rules and professional authorization requirements.
+          </p>
+        </aside>
+
+        <!-- Right Contact Form -->
+        <div class="contact-form-card reveal">
+          <h2>Send an Inquiry</h2>
+          <p>Complete the form below and select your required service category.</p>
+
+          <form id="contact-form" data-contact-form novalidate>
+            <div class="form-grid">
+              <div class="form-group">
+                <label class="form-label" for="fullName">Full Name <span class="required-star" aria-hidden="true">*</span></label>
+                <input type="text" id="fullName" name="fullName" class="form-control" placeholder="e.g., Jordan Taylor" required autocomplete="name">
+                <span class="form-error" id="fullName-error" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="businessEmail">Business Email <span class="required-star" aria-hidden="true">*</span></label>
+                <input type="email" id="businessEmail" name="businessEmail" class="form-control" placeholder="e.g., name@company.com" required autocomplete="email">
+                <span class="form-error" id="businessEmail-error" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="companyName">Company Name <span class="required-star" aria-hidden="true">*</span></label>
+                <input type="text" id="companyName" name="companyName" class="form-control" placeholder="e.g., Northbridge Ventures Ltd." required autocomplete="organization">
+                <span class="form-error" id="companyName-error" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="country">Country <span class="required-star" aria-hidden="true">*</span></label>
+                <input type="text" id="country" name="country" class="form-control" placeholder="e.g., United Kingdom" required autocomplete="country-name">
+                <span class="form-error" id="country-error" role="alert"></span>
+              </div>
+
+              <div class="form-group full-width">
+                <label class="form-label" for="requiredService">Required Service <span class="required-star" aria-hidden="true">*</span></label>
+                <select id="requiredService" name="requiredService" class="form-control" required>
+                  <option value="">Select a service category...</option>
+                  <option value="bookkeeping">01. Bookkeeping Services</option>
+                  <option value="reporting">02. Accounting &amp; Financial Reporting</option>
+                  <option value="payroll">03. Payroll Management</option>
+                  <option value="tax">04. Tax &amp; Compliance Support</option>
+                  <option value="software">05. Accounting Software Management (QBO / Xero / Zoho Books)</option>
+                  <option value="budgeting">06. Budgeting Services</option>
+                  <option value="forecasting">07. Financial Forecasting</option>
+                  <option value="multiple">Multiple Services / General Inquiry</option>
+                </select>
+                <span class="form-error" id="requiredService-error" role="alert"></span>
+              </div>
+
+              <div class="form-group full-width">
+                <label class="form-label" for="message">Message <span class="required-star" aria-hidden="true">*</span></label>
+                <textarea id="message" name="message" class="form-control" placeholder="Briefly describe your business, current accounting software, and support requirements..." required></textarea>
+                <span class="form-error" id="message-error" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <p class="form-disclaimer">
+                By submitting this inquiry, you acknowledge our <a href="privacy-policy.html" style="text-decoration: underline;">Privacy Policy</a>.
+              </p>
+              <button type="submit" class="btn btn-primary">
+                Submit Inquiry
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </button>
+            </div>
+
+            <div class="form-status-banner" id="form-status-banner" role="status" aria-live="polite">
+              <h3>Inquiry Validated &amp; Prepared</h3>
+              <p id="form-status-text"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo" aria-label="Amizex Accounting Solutions">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M4 20L12 4L20 20" />
+                <path d="M7.5 14.5H16.5" />
+              </svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-name">AMIZEX</span>
+              <span class="brand-sub">Accounting Solutions</span>
+            </span>
+          </a>
+          <p class="footer-tagline">
+            Your Trusted Partner in Accounting &amp; Financial Management. Delivering clarity, control, and confidence for modern businesses.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Our Services</a></li>
+            <li><a href="industries.html">Industries We Serve</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Core Services</h3>
+          <ul class="footer-links">
+            <li><a href="services.html#bookkeeping">Bookkeeping Services</a></li>
+            <li><a href="services.html#reporting">Accounting &amp; Financial Reporting</a></li>
+            <li><a href="services.html#payroll">Payroll Management</a></li>
+            <li><a href="services.html#tax-compliance">Tax &amp; Compliance Support</a></li>
+            <li><a href="services.html#software">Accounting Software Management</a></li>
+            <li><a href="services.html#budgeting">Budgeting Services</a></li>
+            <li><a href="services.html#forecasting">Financial Forecasting</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Contact (Placeholder)</h3>
+          <ul class="footer-contact-list">
+            <li>Email: contact@amizex-placeholder.example</li>
+            <li>Phone: +00 (000) 000-0000</li>
+            <li>Office: [Placeholder Suite, Business District]</li>
+            <li>Hours: Mon – Fri, 09:00 – 18:00</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span data-current-year>2026</span> Amizex Accounting Solutions. All rights reserved.</p>
+        <div class="footer-legal-links">
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <a href="services.html#tax-compliance">Compliance Notice</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" data-back-to-top aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
